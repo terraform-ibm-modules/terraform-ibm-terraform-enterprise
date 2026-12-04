@@ -4,7 +4,7 @@
 
 module "icd_redis" {
   source             = "terraform-ibm-modules/icd-redis/ibm"
-  version            = "3.2.2"
+  version            = "3.3.0"
   resource_group_id  = var.resource_group_id
   name               = var.redis_instance_name
   region             = var.region
